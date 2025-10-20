@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Works | Aditi Jha</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="header-left">
+      <h1 class="artist-name">✨ Aditi Jha ✨</h1>
+      <p class="tagline">Turning imagination into art 🎨</p>
+    </div>
+    <div class="header-right">
+      <img src="images/art.jpg" alt="Artist Photo" class="profile-pic" />
+    </div>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="works.html" class="active">Works</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- Works Section -->
+  <section id="works">
+    <h1 class="aboutme">My Artworks</h1>
+    <div class="section-box">
+      <div class="gallery">
+        <div class="art-card">
+          <img src="images/cat.jpg" alt="Sketch 1" />
+          <p class="name">Sunil : dark blue</p>
+          <span class="price">NPR 50,000 </span>
+          
+        </div>
+
+        <div class="art-card">
+          <img src="images/hello.jpg" alt="Sketch 2" />
+          <p class="name">The Peaks</p>
+          <span class="price">NPR 20,000</span>
+          
+        </div>
+
+        <div class="art-card">
+          <img src="images/cow.jpg" alt="Sketch 3" />
+          <p class="name">Sunset Meadow with Butterflies and Rabbits</p>
+          <span class="price">NPR 25,000</span>
+         
+        </div>
+
+        <div class="art-card">
+          <img src="images/dog.jpg" alt="Sketch 4" />
+          <p class="name">Radha Krishna under moonlight</p>
+          <span class="price">NPR 25000</span>
+          
+        </div>
+
+        <div class="art-card">
+          <img src="images/duck.jpg" alt="Sketch 5" />
+          <p class="name">Kishori</p>
+          <span class="price">NPR 35000</span>
+          
+        </div>
+
+        <div class="art-card">
+          <img src="images/pig.jpg" alt="Sketch 6" />
+          <p class="name">Forest Serenity</p>
+          <span class="price">NPR 25000</span>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Image Popup Modal -->
+  <div id="imageModal" class="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="modalImg" />
+    <div id="caption"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
